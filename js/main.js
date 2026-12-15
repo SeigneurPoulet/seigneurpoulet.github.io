@@ -11,25 +11,25 @@
      Tip: use MP4 (H.264) for the widest support and keep files light. */
   var PROJECTS = [
     {
-      imgs: ['media/Corvidae1.png', 'media/Corvidae2.png', 'media/Corvidae3.png', 'media/Corvidae4.png', 'media/Corvidae5.mp4'],
+      imgs: ['media/Corvidae1.jpg', 'media/Corvidae2.jpg', 'media/Corvidae3.jpg', 'media/Corvidae4.jpg', 'media/Corvidae5.mp4'],
       cat: { en: 'Creatures', fr: 'Créatures' },
       title: { en: 'The Corvidae and the Butcher', fr: 'Le Corvidae et le Boucher' },
       desc: { en: 'Do you fear crows\? No\? You will soon', fr: 'Avez vous peur des corbeaux \? Non \? C\'est pour bientôt' }
     },
     {
-      imgs: ['media/Deathclaw1.png', 'media/Deathclaw2.png', 'media/Deathclaw3.png'],
+      imgs: ['media/Deathclaw1.jpg', 'media/Deathclaw2.jpg', 'media/Deathclaw3.jpg'],
       cat: { en: 'Creatures', fr: 'Créatures' },
       title: { en: 'Deathclaw', fr: 'Griffemort' },
       desc: { en: 'Tell the story of this project here.', fr: 'Racontez l\'histoire de ce projet ici.' }
     },
     {
-      imgs: ['media/Draco1.png', 'media/Draco2.png', 'media/Draco3.png', 'media/Draco4.png'],
+      imgs: ['media/Draco1.jpg', 'media/Draco2.jpg', 'media/Draco3.jpg', 'media/Draco4.jpg'],
       cat: { en: 'Creatures', fr: 'Créatures' },
       title: { en: 'Dracosuchus Tropicalis', fr: 'Dracosuchus Tropicalis' },
       desc: { en: 'Tell the story of this project here.', fr: 'Racontez l\'histoire de ce projet ici.' }
     },
     {
-      imgs: ['media/Ashe1.mp4', 'media/Ashe2.png', 'media/Ashe3.png', 'media/Ashe4.png'],
+      imgs: ['media/Ashe1.mp4', 'media/Ashe2.jpg', 'media/Ashe3.jpg', 'media/Ashe4.jpg'],
       cat: { en: 'Props', fr: 'Props' },
       title: { en: 'Ashe\'s riffle', fr: 'Le fusil de Ashe' },
       desc: { en: 'Tell the story of this project here.', fr: 'Racontez l\'histoire de ce projet ici.' }
